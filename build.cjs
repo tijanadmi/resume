@@ -15,7 +15,7 @@ const services=[
 ['Business software|Poslovni softver','Web applications tailored to how your team enters, reviews and shares information.|Veb aplikacije prilagođene načinu na koji vaš tim unosi, proverava i deli podatke.'],
 ['APIs & databases|API-ji i baze podataka','Database design, integration with existing systems and automated data exchange.|Projektovanje baza, povezivanje postojećih sistema i automatizacija razmene podataka.']]
 const fs = require('node:fs')
-const base='https://resume.tdispaces.com/'
+const base='https://tdispaces.com/'
 const social='<a href="https://www.linkedin.com/in/tijana-dmitrovic-ilijev-2904223b/">LinkedIn ↗</a> <a href="https://github.com/tijanadmi">GitHub ↗</a>'
 const email='<a href="mailto:tijanadmi@yahoo.com">tijanadmi@yahoo.com</a>'
 const tech=['Next.js','React','Go','Docker','PostgreSQL']
